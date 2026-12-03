@@ -21,7 +21,7 @@
 | 13c | Performance: decide on the intro (it still keeps mobile LCP above 4s) | Change | Todo |
 | 14 | Visitor analytics (Plausible or Google Analytics) | Add | Todo |
 | 15 | Testimonials section, if available | Add | Todo |
-| 16 | "Copy email" button in the Contact section | Add | Todo |
+| 16 | "Copy email" button in the Contact section | Add | Done |
 | 17 | Add the site link to the bio on LinkedIn, YouTube, GitHub, Instagram, X, dev.to, Medium (you) | Add | Todo |
 | 18 | Permanent (301) redirect from `ziadhosny.com` to `www.ziadhosny.com` in Hostinger (you) | Change | Todo |
 | 19 | Add the site link to YouTube video descriptions and publish articles on dev.to and Medium (you) | Add | Todo |

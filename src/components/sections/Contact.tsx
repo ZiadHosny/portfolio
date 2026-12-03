@@ -1,6 +1,7 @@
 import { FiFileText, FiMail } from "react-icons/fi";
 import { Magnetic, Reveal } from "../Motion";
 import { site } from "@/lib/site";
+import { CopyEmail } from "../CopyEmail";
 import { getDict, type Locale } from "@/lib/i18n";
 
 /** Big closing call-to-action before the footer. */
@@ -34,6 +35,9 @@ export const Contact = ({ locale }: { locale: Locale }) => {
             <FiFileText aria-hidden="true" /> {t.resume}
           </a>
         </Magnetic>
+      </Reveal>
+      <Reveal delay={0.3}>
+        <CopyEmail email={site.email} copy={t.copy} copied={t.copied} />
       </Reveal>
     </div>
   </section>
