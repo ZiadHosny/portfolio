@@ -92,6 +92,8 @@ const en = {
     body: "Back-end systems, full-stack products, or a System Design chat — my inbox is open.",
     hello: "Say hello",
     resume: "Resume",
+    copy: "Copy",
+    copied: "Copied!",
   },
   footer: { social: "Social links", updated: "Last updated", intlLocale: "en-US" },
 };
@@ -184,6 +186,8 @@ const ar: typeof en = {
     body: "نظام Back-end، منتج Full-Stack، أو نقاش عن System Design — يسعدني أن أسمع منك.",
     hello: "تواصل معي",
     resume: "السيرة الذاتية",
+    copy: "نسخ",
+    copied: "تم النسخ!",
   },
   footer: { social: "حساباتي", updated: "آخر تحديث", intlLocale: "ar-EG-u-nu-latn" },
 };
